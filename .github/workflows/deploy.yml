@@ -1,0 +1,35 @@
+name: Football Collector
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Download collection
+        run: |
+          curl -fL --retry 3 "https://github.com/GBG10/football-collector/releases/download/v1.0/Football_Collector_iPhone_Upload.zip" -o bundle.zip
+          unzip -q bundle.zip -d parts
+          cat parts/collector-part-* > site.zip
+          unzip -q site.zip -d site
+          test -f site/index.html
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+      - uses: actions/deploy-pages@v4
+        id: deployment
