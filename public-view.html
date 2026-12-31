@@ -1,0 +1,302 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#090e17"><meta name="description" content="Коллекция футбольных фигурок — 600 экспонатов."><title>Football Collector — коллекция фигурок</title><style>
+*{box-sizing:border-box}body{margin:0;background:#090e17;color:#f6f7fb;font:15px Arial,sans-serif;--lime:#c0fa49;--muted:#a2afc3;color-scheme:dark}header,main{max-width:1180px;margin:auto;padding:0 22px}header,.row,nav,.line{display:flex;align-items:center;gap:10px}header,.line{justify-content:space-between}header{height:82px}.logo{font-size:27px;font-weight:1000;font-style:italic;letter-spacing:-1.6px}.logo:before{content:'';display:inline-block;background:var(--lime);width:13px;height:20px;transform:skew(-16deg);margin-right:7px}button,input,select,.btn{font:inherit;color:inherit;background:#151e2c;border:1px solid #273447;border-radius:12px;padding:12px;min-width:0}button,.btn{cursor:pointer;font-weight:bold;text-decoration:none}button:hover,.btn:hover{border-color:var(--lime)}.on,.primary{background:var(--lime);color:#101820;border-color:transparent}nav button{background:none;color:var(--muted);border:0;font-size:14px}nav svg{display:none}main{padding-bottom:115px}h1,h2,p{margin:0}h1{font-size:clamp(34px,5vw,62px);letter-spacing:-.05em;font-weight:900}h2{font-size:23px;letter-spacing:-.7px;margin:26px 0 16px}small,p{color:var(--muted);line-height:1.55}small{display:block;font-size:13px}a{color:var(--lime)}.hero{background:radial-gradient(ellipse at 75% 70%,#2d5794,transparent 58%),linear-gradient(115deg,#182943,#0e1828);border:1px solid #293c55;position:relative;overflow:hidden;padding:44px;border-radius:25px}.hero canvas{object-fit:contain;position:absolute;height:97%;width:47%;right:1%;bottom:0}.hero div{position:relative;pointer-events:none}.hero button{pointer-events:auto;margin-top:24px;padding:14px 21px}.hero h1{margin:16px 0 9px;font-style:italic}.hero p{color:#ccd7e6}.tag{font:bold 12px Arial;letter-spacing:1.7px;color:var(--lime);text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:15px}.tile{display:flex;flex-direction:column;position:relative;padding:0;overflow:hidden;text-align:left;background:#121b29;border-radius:18px}.tile canvas{height:auto;width:100%;display:block;aspect-ratio:400/550;background:radial-gradient(ellipse at 50% 70%,var(--glow),#162338 75%)}.tile div{padding:14px}.tile small{margin-top:5px;font-weight:400}.tile b{display:block;line-height:1.2}.badge{position:absolute;left:10px;top:10px;font-size:11px;color:var(--accent);border-radius:8px;background:#0d1523db;padding:5px 7px}.num{position:absolute;right:13px;top:14px;color:#e3eaf5;font-size:13px}.row{flex-wrap:wrap;margin:15px 0}.row input{flex:1;min-width:130px}select{max-width:100%;font-size:14px}.line button{color:var(--lime);background:none;border:0}.list{display:grid;gap:8px}.item{display:flex;align-items:center;gap:13px;text-align:left;width:100%}.item span:nth-child(2){flex:1}.item canvas,.mon{width:52px;height:71.5px;background:#243145;border-radius:8px;display:grid;place-items:center}.group{display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:12px}.group button{text-align:left;display:flex;align-items:center;gap:16px}.group canvas{width:85px;height:auto;flex-shrink:0}.group span{flex:1}.group strong{color:var(--lime);font-size:23px}.group small{margin-top:6px}dialog{border:1px solid #384457;background:#101926;color:white;border-radius:22px;padding:14px;width:min(470px,96vw);max-height:92dvh}dialog::backdrop{background:#02060cd9;backdrop-filter:blur(6px)}dialog canvas{width:100%;height:auto;aspect-ratio:1000/1476;border-radius:14px;display:block;margin:10px 0}dialog .row>*{flex:1;text-align:center}dialog select{width:100%;margin-top:6px}dialog .line button{font-size:20px;padding:7px}dialog a{font-size:14px}dialog p{margin:8px 0}.empty{padding:30px 0;grid-column:1/-1}.wish{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263549;padding:10px 0;gap:10px;overflow-wrap:anywhere}.stats{display:flex;gap:20px;margin-top:22px}.stats button{flex:1;text-align:left}.stats b{font-size:24px;margin-right:8px}.muted{color:var(--muted)}.mini{font-size:13px}.filters select{flex:auto}
+@media(max-width:750px){header,main{padding-inline:15px}header{height:64px}nav{position:fixed;bottom:0;left:0;right:0;background:#101827f7;border-top:1px solid #263246;z-index:3;gap:0;padding:7px 3px calc(7px + env(safe-area-inset-bottom))}nav button{flex:1;font-size:10px;padding:5px 0}nav svg{display:block;margin:0 auto 5px}nav .on{background:none;color:var(--lime)}.hero{padding:23px 18px}.hero canvas{width:52%;height:64%;right:-2%;bottom:3%}.hero h1{font-size:clamp(25px,6.1vw,38px)}.hero p{font-size:13px;max-width:44%}.tag{font-size:10px;letter-spacing:1px}.hero button{font-size:13px;padding:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile div{padding:11px}.tile b{font-size:14px}small{font-size:12px}.stats{gap:7px;margin-top:12px}.stats button{padding:11px;font-size:12px}.stats b{display:block;margin-bottom:4px}.badge{font-size:10px;left:6px;top:6px}.num{font-size:11px;top:10px;right:9px}.row{gap:7px}.filters select{max-width:49%;padding:11px 6px;font-size:13px}.row input{font-size:16px}h2{font-size:20px}.line button{padding-inline:3px;font-size:13px}}
+@media(max-width:480px){.tile{padding-top:12px;background:#162338}.tile div{background:#121b29;width:100%;flex:1}}
+header{border-bottom:1px solid #273447;margin-bottom:24px}.showcase{padding:22px 0 8px}.showcase h1{font-size:clamp(36px,6vw,62px)}.showcase p{margin-top:8px;font-size:15px}.totals{display:flex;gap:10px;margin:20px 0;flex-wrap:wrap}.totals div{flex:1;min-width:92px;background:#121d2d;border:1px solid #293c55;border-radius:14px;padding:14px}.totals strong{display:block;font-size:26px;letter-spacing:-.8px}.totals small{font-size:12px}.totals div:first-child strong{color:var(--lime)}.filter-panel{padding:16px;background:#101926;border:1px solid #29384d;border-radius:16px}.search-line{display:flex;gap:8px}.search-line input{flex:1;width:100%}.filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.filter-grid select{width:100%;min-width:0}.results-head{margin:22px 0 14px}.results-head h2{margin:0}.tile small{overflow-wrap:anywhere}.tile div{flex:1;width:100%;background:#121b29}.more{width:100%;margin-top:20px}.more[hidden]{display:none}dl{display:grid;grid-template-columns:auto 1fr;gap:9px 16px;font-size:14px;margin:16px 5px}dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}dialog .views{flex-wrap:nowrap}dialog .views button{padding:10px 4px}dialog .cardbar{position:sticky;top:-14px;background:#101926;padding:5px 0;z-index:1}footer{color:var(--muted);text-align:center;padding-top:36px;font-size:12px} @media(max-width:750px){header{margin-bottom:4px}main{padding-bottom:36px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile div{padding:10px}.badge{font-size:10px;left:6px;top:6px}.num{font-size:11px;right:7px;top:8px}.totals div{padding:11px}.totals strong{font-size:23px}.filter-panel{padding:11px}.filter-grid select{font-size:12px;padding:10px 6px}.tile b{font-size:14px}.tile small{font-size:11px}}</style></head><body><header><div class="logo">Collector</div><small>Коллекция фигурок</small></header><main><section class="showcase"><h1>Моя коллекция</h1><p>Футбольные фигурки SoccerWe и KoDoTo.</p><div class="totals"><div><strong id="total">600</strong><small>Фигурок</small></div><div><strong id="rare">145</strong><small>Редких</small></div><div><strong id="superrare">95</strong><small>Суперредких</small></div></div></section><section class="filter-panel" aria-label="Поиск фигурок"><div class="search-line"><input id="query" type="search" placeholder="Игрок, команда, номер" aria-label="Поиск фигурок"><button type="button" id="reset">Сбросить</button></div><div class="filter-grid"><select id="shelf" aria-label="Полка"></select><select id="team" aria-label="Команда"></select><select id="rarity" aria-label="Редкость"></select><select id="brand" aria-label="Производитель"></select><select id="kit" aria-label="Форма"></select></div></section><div class="results-head"><h2 id="result-count" aria-live="polite"></h2></div><section id="results" class="grid" aria-label="Карточки фигурок"></section><button type="button" class="more" id="more" hidden>Показать ещё</button><footer>Football Collector</footer></main><dialog aria-label="Карточка фигурки"></dialog><script src="db.js?v=103"></script><script>const byId=new Map(rows.map(r=>[r.id,r]))
+const el=id=>document.getElementById(id),main=document.querySelector('main'),dlg=document.querySelector('dialog'),nav=document.querySelector('nav')
+const kits=["Вся форма","Белая Siemens","Белая с синим","Белая с бирюзовым","Белая с золотом","Белая с оранжевой окантовкой","Чёрная вратарская","Оранжевая вратарская","Белая с розовыми вставками","Белая с графичными номерами","Розовая","Белая с розовыми полосками","Жёлтая","Зелёная вратарская","Чёрная с серебром","Жёлтая вратарская","Чёрная с бирюзой","Синяя вратарская","Барселона · Чёрная вратарская UNICEF","Барселона · Тёмные полосы Qatar Airways","Барселона · Широкие полосы без спонсора","Барселона · Синие шорты Qatar Airways","Барселона · Горизонтальные полосы","Сити · Белые шорты, чёрный номер","Сити · Тёмные рукава, голубые шорты","Сити · Чёрная окантовка, голубые шорты","Сити · Белые шорты, белый номер","Сити · Светло-голубая, белые гетры","Сити · Белые манжеты, голубые гетры","Барселона · Чёрная вратарская Qatar Airways","Барселона · Красно-синие полосы · тёмные шорты Qatar Airways","Барселона · Две половины UNICEF","Барселона · Клетка Rakuten","Барселона · Полосы с золотой окантовкой Rakuten","Барселона · Тонкие полосы · тёмные шорты Rakuten","Барселона · Чёрная с золотом Rakuten","Барселона · Тонкие полосы · синие шорты Rakuten","Барселона · Жёлтая с красными полосами на спине Qatar Airways","Барселона · Жёлтая с диагональной полосой Rakuten","МЮ · Зелёная вратарская Sharp","МЮ · Красная AIG","МЮ · Красная без спонсора","МЮ · Красная Vodafone","МЮ · Красная Sharp","МЮ · Красная Aon","Ливерпуль · Белые манжеты","Ливерпуль · Тонкие белые полосы","Ливерпуль · Красная Carlsberg","Ливерпуль · Золотая окантовка","Ливерпуль · Белый кант на плечах","Ливерпуль · Однотонная красная","МЮ · Красная Chevrolet без контрастных манжет","МЮ · Голубая вратарская Chevrolet","МЮ · Зелёная вратарская Chevrolet","МЮ · Светло-жёлтая Chevrolet","МЮ · Чёрная вратарская Chevrolet","Бавария · Красно-синие полосы Telekom","Бавария · Тёмная вратарская Telekom","Бавария · Голубая вратарская T-Home","Бавария · Красная Telekom, красные шорты","Бавария · Красная с тонкими белыми полосами Telekom","Бавария · Бордовая Telekom, белые шорты","Бавария · Чёрная вратарская Telekom","Бавария · Красная Telekom с белой окантовкой и полосами на гетрах","Бавария · Бордовая Telekom, тёмно-синие шорты","Челси · Синяя Samsung, белая окантовка","Челси · Синяя Yokohama, полосатые гетры","Челси · Тёмно-синяя Yokohama, белые гетры","Челси · Жёлтая Samsung","Челси · Голубая вратарская Yokohama","Челси · Тёмно-синяя Yokohama с тонкими горизонтальными полосами","Челси · Синяя Samsung с тонкими полосами","Челси · Тёмно-синяя 3, белые гетры","Челси · Зелёная вратарская Yokohama","Челси · Синяя Yokohama, белый V-воротник, синие гетры","Челси · Чёрная Yokohama","Бавария · Серая вратарская Telekom","Челси · Салатовая вратарская Samsung","Ювентус · Оранжевая вратарская Jeep (повязка)","Ювентус · Белая с чёрными полосами Jeep и зелёными деталями","Ювентус · Чёрно-белая Danone","Ювентус · Чёрно-белая Jeep (чёрные шорты, чёрные термоперчатки)","Ювентус · Чёрно-белая New Holland с жёлтой окантовкой","Ювентус · Чёрно-белая TELE+","Ювентус · Чёрно-белая Jeep (белые шорты, узкие полосы)","Ювентус · Чёрно-белая Jeep (широкая центральная вставка)","Ювентус · Чёрная вратарская Jeep","Ювентус · Чёрно-белая Jeep (белые шорты)","Ювентус · Жёлтая выездная Jeep","Ювентус · Жёлтая вратарская Jeep","Ювентус · Оранжевая вратарская Jeep","Милан · Красно-чёрная Opel (чёрные шорты)","Милан · Красно-чёрная Fly Emirates (белые шорты, чёрные рукава)","Милан · Красно-чёрная bwin (чёрные шорты)","Милан · Красно-чёрная Emirates Fly Better (белые шорты)","Милан · Красно-чёрная Fly Emirates (белые шорты, красные рукава)","Милан · Красно-чёрная bwin (белые шорты)","Милан · Красно-чёрная Fly Emirates (чёрные шорты)","Милан · Красно-чёрная bwin (чёрные шорты, длинные рукава)","ПСЖ · Бирюзовая вратарская ALL","ПСЖ · Тёмно-синяя Fly Emirates (серый ворот, бордовая грудь)","ПСЖ · Тёмно-синяя Fly Emirates (бордовые рукава)","ПСЖ · Тёмно-синяя Fly Emirates (бордовая центральная полоса)","ПСЖ · Тёмно-синяя ALL (длинные рукава)","ПСЖ · Тёмно-синяя Fly Emirates (тонкая белая полоса)","ПСЖ · Тёмно-синяя ALL (короткие рукава)","Арсенал · Бордовая O2","Арсенал · Красно-белая Fly Emirates (белые рукава, красные полосы)","Арсенал · Красно-белая Fly Emirates (тёмный кант рукавов)","Арсенал · Чёрная Fly Emirates","Арсенал · Красно-белая Fly Emirates (красные рукава, белые полосы и тёмный кант)","Интер · Чёрная Pirelli","Интер · Сине-чёрная Pirelli (широкие полосы)","Интер · Сине-чёрная Pirelli (широкие полосы, золотистые надписи)","Интер · Чёрная Pirelli (тонкие синие полосы)","Боруссия · Жёлтая Evonik (вертикальные чёрные полосы)","Боруссия · Золотисто-жёлтая Evonik (диагональные чёрные полосы)","Боруссия · Золотисто-жёлтая Evonik (тонкие горизонтальные полосы)","Арсенал · Зелёная вратарская Fly Emirates","Боруссия · Жёлтая Evonik (без полос)","Арсенал · Красно-белая O2","Интер · Чёрная Pirelli (широкие тёмные полосы)","Атлетико · Красно-белая Plus500 (бордовые рукава, бордовая спина)","Атлетико · Красно-белая Azerbaijan","Атлетико · Красно-белая Plus500 (синие шорты)","Атлетико · Жёлтая Trade Plus500 (короткие рукава)","Атлетико · Жёлтая Trade Plus500 (длинные рукава)","Атлетико · Красно-белая Plus500 (размытые полосы)","Тоттенхэм · Белая AIA (диагональные чёрные полосы)","Тоттенхэм · Белая Autonomy (длинные рукава)","Тоттенхэм · Белая AIA","Галатасарай · Красно-оранжевая Türk Telekom (красные шорты)","Галатасарай · Бордово-оранжевая (белые шорты)","Галатасарай · Оранжево-бордовая SOCAR","Эвертон · Синяя SportPesa (длинные рукава)","Эвертон · Синяя Chang","Рома · Бордовая (белые шорты)","Рома · Бордовая (бордовые шорты)","Фиорентина · Фиолетовая Nintendo","Фиорентина · Синяя Mazda","Коринтианс · Белая Neo Química","Коринтианс · Белая CAIXA","Зенит · Белая Газпром","Монако · Красно-белая FEDCOM","Наполи · Голубая Lete","Лацио · Голубая (длинные рукава)","Байер · Красно-чёрная LG","Вольфсбург · Зелёная Volkswagen","Вест Хэм · Бордово-голубая","Лестер · Синяя King Power","Атлетико Минейро · Чёрно-белая BMG","Лос-Анджелес Гэлакси · Белая Herbalife","Нью-Йорк Сити · Голубая Etihad","Бразилия · Жёлтая (зелёная окантовка, синие шорты)","Бразилия · Жёлтая (без зелёной окантовки)","Бразилия · Жёлтая (горизонтальная зелёная полоса на груди)","Германия · Белая с красно-чёрной полосой","Германия · Белая с серым принтом","Германия · Зелёная вратарская","Германия · Белая 2018","Аргентина · Бело-голубая, чёрные шорты","Аргентина · Голубые рукава, чёрные шорты","Аргентина · Голубые полосы, белые шорты","Аргентина · Светло-голубые полосы, белые шорты","Испания · Красная с длинным рукавом, синие шорты","Испания · Красная, красные шорты","Испания · Синяя вратарская","Франция · Тёмно-синяя","Франция · Тёмная с белыми шортами (Рибери, Бензема, Погба)","Франция · Синяя","Португалия · Бордовая","Португалия · Бордовая (длинные рукава)","Португалия · Красно-бордовая, зелёные гетры","Италия · Голубая","Италия · Голубая, белые шорты","Италия · Тёмно-синяя с золотым номером","Италия · Бордовая вратарская","Уругвай · Голубая, чёрные гетры","Нидерланды · Оранжевая с короткими рукавами","Нидерланды · Оранжевая, белые шорты","Бельгия · Красная","Англия · Белая","Англия · Белая, чёрные шорты","Словакия · Белая","Швеция · Жёлтая","Швеция · Жёлтая с зелёной полосой","Колумбия · Жёлтая, синие шорты","Колумбия · Жёлтая, белые шорты","Польша · Белая","Уэльс · Красная","Кот-д’Ивуар · Оранжевая","Норвегия · Красная","Испания · Красная с золотым узором, синие шорты","Бразилия · Жёлтая с зелёными вертикальными вставками","Франция · Тёмно-синяя с голубыми рукавами, белые шорты","Португалия · Ярко-красная, зелёные гетры","Италия · Синяя ретро, номер белого цвета","Уругвай · Голубая, голубые гетры","Нидерланды · Оранжевая с длинными рукавами","МЮ · Красная Aon, чёрные шорты","Ювентус · Чёрно-белая Jeep (широкая центральная вставка, белые шорты)","МЮ · Красная Chevrolet с чёрно-белой окантовкой рукавов","МЮ · Красная Chevrolet со светлой окантовкой рукавов"]
+const levels=['Без оценки','Обычная','Редкая','Суперредкая','Легендарная','Эксклюзивная'],colors=['#9daabd','#dae2eb','#61baff','#c28cff','#ffcc54','#ff6767'],brands=['Не определён','SoccerWe','KoDoTo']
+const val=(r,k)=>r[k]??0,rank=r=>val(r,'rank'),brand=r=>brands[val(r,'brand')],code=r=>r.personal?"ID-"+r.id:r.photo?(r.club==='Манчестер Сити'?'MC-':r.club==='Ливерпуль'?'LFC-':r.club==='Манчестер Юнайтед'?'MU-':r.id<=89?'RM-':'FCB-')+String(r.id).padStart(2,'0'):'Полка '+r.s,team=r=>r.club|| (r.studio?'Реал Мадрид':r.g),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const cache=new Map()
+function loadPic(i){if(!cache.has(i)){let p=new Image();cache.set(i,new Promise((ok,no)=>{p.onload=()=>ok(p);p.onerror=no;p.src="studio/"+i+".webp"+(/^(chelsea-(276|278|595|596)-)/.test(i)?"?v=71":"")}));if(cache.size>5)cache.delete(cache.keys().next().value)}return cache.get(i)}
+function drawStand(c,img,r,x,y,w,h,foot,cx,bottom,width,baseH,side){
+ const a=document.createElement('canvas'),s=a.getContext('2d',{willReadFrequently:true})
+ a.width=w;a.height=h-foot
+ s.drawImage(img,x,y+foot,w,a.height,0,0,w,a.height)
+ const pixels=s.getImageData(0,0,w,a.height).data
+ let left=w,right=0,low=0
+ for(let j=0;j<a.height;j++)for(let i=0;i<w;i++){
+   if(pixels[(j*w+i)*4+3]<160)continue
+   low=j+1
+   if(j>a.height*.46){left=Math.min(left,i);right=Math.max(right,i+1)}
+ }
+ const mid=(left+right)/2,span=right-left
+ const tint=[142,145].includes(r.id)?["#4167a1","#7599ce","#9cbaec","#799fd8","#3f6396"]:r.id>=80&&r.id<=89?['#034346','#0f969b','#36b5b4','#0a8386','#034448']:
+ r.id===97?['#322d24','#726556','#ad9f89','#786959','#302c27']:r.photo?.[0]===7423&&[8,45,31].includes(r.num)?["#630910","#9e2029","#d33741","#9e2029","#580710"]:r.photo?.[0]>=7421||r.club==='Барселона'||r.id>=51&&r.id<=56?['#604126','#b98b56','#eac994','#bd915e','#684826']:
+ [4,16,19,25,26].includes(r.id)?['#bcb9b8','#efedeb','#fff','#f1eeec','#bbb9b6']:
+ ['#686c72','#b6bac0','#e3e5e6','#b1b5b9','#676a71']
+ const rim=Math.min(a.height*.73,h*.051)
+ const grad=s.createLinearGradient(left,0,right,0)
+ tint.forEach((v,i)=>grad.addColorStop(i/4,v))
+ s.globalCompositeOperation='source-atop'
+ s.fillStyle=grad;s.beginPath()
+ s.moveTo(left,low-rim-span*.052)
+ s.quadraticCurveTo(mid,low-rim+span*.052,right,low-rim-span*.052)
+ s.lineTo(right,a.height);s.lineTo(left,a.height);s.closePath();s.fill()
+ c.drawImage(a,cx-width/2,bottom-baseH,width,baseH)
+ // Keep the manufacturer inscription only on the front; every rendered back has a blank rim.
+ if(side!==0)return
+ const label=(Number(val(r,'brand'))||r.brand)===2?'KODOTO':'SoccerWe'
+ const size=rim*baseH/a.height*.69
+ c.font='bold '+size+'px Arial';c.textAlign='center';c.textBaseline='middle'
+ c.fillStyle=r.id>=80&&r.id<=89?'#062f34':'#292830'
+ c.fillText(label,cx+(mid-w/2)*width/w,bottom-(a.height-low+rim*.51)*baseH/a.height,span*width/w*.59)
+}
+// Restore clear front pedestal lettering from the fourth-shelf correction.
+// The scale calibration below applies to all verified MU, Bayern and Chelsea cards.
+const collectorNecks={"193":[0.475,0.496],"194":[0.473,0.485],"195":[0.479,0.497],"196":[0.491,0.482],"197":[0.489,0.497],"198":[0.482,0.495],"199":[0.491,0.493],"200":[0.471,0.488],"201":[0.492,0.494],"202":[0.494,0.497],"203":[0.5,0.488],"204":[0.505,0.496],"205":[0.499,0.496],"232":[0.496,0.502],"233":[0.479,0.462],"234":[0.501,0.494],"235":[0.467,0.488],"236":[0.495,0.485],"237":[0.493,0.495],"238":[0.478,0.49],"239":[0.495,0.498],"240":[0.495,0.496],"241":[0.464,0.471],"242":[0.493,0.494],"243":[0.508,0.493],"244":[0.48,0.491],"245":[0.465,0.466],"246":[0.469,0.488],"247":[0.491,0.489],"248":[0.452,0.457],"249":[0.47,0.48],"250":[0.484,0.477],"251":[0.499,0.513],"252":[0.494,0.496],"253":[0.509,0.506],"254":[0.472,0.495],"255":[0.45,0.486],"256":[0.479,0.495],"257":[0.484,0.5],"258":[0.507,0.507],"259":[0.468,0.483],"260":[0.472,0.5],"261":[0.493,0.481],"262":[0.536,0.462],"263":[0.501,0.487],"264":[0.487,0.489],"265":[0.514,0.517],"266":[0.5,0.504],"267":[0.505,0.511],"268":[0.493,0.491],"269":[0.51,0.508],"270":[0.514,0.501],"271":[0.522,0.506],"272":[0.5,0.513],"273":[0.543,0.541],"274":[0.508,0.509]};
+const shelf4Red=new Set([223,225,227,231,233,241,243,244,246,249]);
+const shelf4Brand=(r)=>r.brand===2?'KODOTO':'SoccerWe';
+function shelf4FrontStand(img,r){
+ const w=img.width,h=img.height,a=document.createElement('canvas');a.width=w;a.height=h;
+ const t=a.getContext('2d',{willReadFrequently:true});t.drawImage(img,0,0);
+ const d=t.getImageData(0,0,w,h).data;let L=w,R=0;
+ for(let y=Math.round(h*.94);y<Math.round(h*.96);y++)for(let x=0;x<w;x++)if(d[(y*w+x)*4+3]>180){L=Math.min(L,x);R=Math.max(R,x)}
+ const span=R-L;if(span<10)return a;
+ const mid=(L+R)/2, top=h*.948, bot=h*.991;
+ // Clean only the face of the original rim. The top, silhouette and edge remain untouched.
+ function sampled(x,y){
+  let sum=[0,0,0],n=0;for(let j=-2;j<=2;j++)for(let i=-3;i<=3;i++){
+   let xx=Math.max(0,Math.min(w-1,Math.round(x+i))),yy=Math.max(0,Math.min(h-1,Math.round(y+j))),k=(yy*w+xx)*4;
+   if(d[k+3]>180){sum[0]+=d[k];sum[1]+=d[k+1];sum[2]+=d[k+2];n++}
+  }return sum.map(v=>Math.round(v/Math.max(1,n)))
+ }
+ const left=sampled(L+span*.10,h*.966),right=sampled(R-span*.10,h*.966);
+ const center=left.map((v,i)=>Math.min(255,Math.round((v+right[i])/2*1.12)));
+ const rgb=v=>'rgb('+v.join(',')+')';
+ // Keep the original shade; patch only the letter area using a softly feathered fill.
+ const patch=document.createElement('canvas');patch.width=w;patch.height=h;const p=patch.getContext('2d');
+ const grad=p.createLinearGradient(L,0,R,0);grad.addColorStop(0,rgb(left));grad.addColorStop(.5,rgb(center));grad.addColorStop(1,rgb(right));
+ p.fillStyle=grad;p.beginPath();p.moveTo(L+span*.10,top-2);p.quadraticCurveTo(mid,top+2,R-span*.10,top-2);p.lineTo(R-span*.10,bot);p.quadraticCurveTo(mid,bot+1,L+span*.10,bot);p.closePath();p.fill();
+ p.globalCompositeOperation='destination-in';let fade=p.createLinearGradient(L,0,R,0);fade.addColorStop(0,'#0000');fade.addColorStop(.10,'#0000');fade.addColorStop(.19,'#000');fade.addColorStop(.81,'#000');fade.addColorStop(.90,'#0000');fade.addColorStop(1,'#0000');p.fillStyle=fade;p.fillRect(0,0,w,h);
+ t.save();t.globalCompositeOperation='source-atop';t.drawImage(patch,0,0);
+ const label=shelf4Brand(r);let size=Math.min(h*.035,span/(label.length*.65+1));
+ t.font='bold '+size+'px Arial, sans-serif';t.textAlign='center';t.textBaseline='middle';
+ t.lineWidth=Math.max(.6,size*.055);t.strokeStyle=shelf4Red.has(r.id)?'#fda19a':(r.id>=254&&r.id!==326?'#ebebeb':'#e7c89a');
+ t.fillStyle=shelf4Red.has(r.id)?'#550c0c':(r.id>=254&&r.id!==326?'#48494b':'#4b3220');
+ t.strokeText(label,mid,h*.969,span*.72);t.fillText(label,mid,h*.969,span*.72);t.restore();return a;
+}
+// Standard calibrated against the approved Real Madrid / Barcelona cards.
+const collectorScale=Object.freeze({height:1.092,bodyHeight:1.04,bodyWidth:1.06});
+function collectorNeck(img,r,side){
+ const known=collectorNecks[r.id]?.[side];if(known)return known;
+ const w=img.width,h=img.height,cv=document.createElement('canvas');cv.width=w;cv.height=h;const c=cv.getContext('2d',{willReadFrequently:true});c.drawImage(img,0,0);
+ const d=c.getImageData(0,0,w,h).data,spans=[];
+ for(let y=0;y<h;y++){let l=w,rr=-1;for(let x=0;x<w;x++)if(d[(y*w+x)*4+3]>160){l=Math.min(l,x);rr=Math.max(rr,x)}spans.push(Math.max(0,rr-l+1))}
+ const lo=Math.round(h*.43),hi=Math.round(h*.61),score=y=>spans.slice(y-3,y+4).reduce((a,b)=>a+b,0)/7;
+ let neck=lo;for(let y=lo;y<=hi;y++)if(score(y)<score(neck))neck=y;
+ (collectorNecks[r.id]??=[])[side]=neck/h;return neck/h;
+}
+function drawCollectorProportions(c,img,r,side,cx,bottom,height){
+ const w=img.width,h=img.height,cut=Math.round(h*collectorNeck(img,r,side)),base=Math.round(h*.88);
+ const target=Math.min(height*collectorScale.height,bottom-12);
+ const normal=target/(cut+(base-cut)*collectorScale.bodyHeight+h-base);
+ const available=c.canvas.width===1000&&cx!==500?440:c.canvas.width*.90;
+ const headScale=Math.min(normal,available/w),bodyScale=normal*collectorScale.bodyWidth;
+ const headH=cut*normal,bodyH=(base-cut)*normal*collectorScale.bodyHeight,baseH=(h-base)*normal;
+ // Keep the existing corrected manufacturer label on shelf four, and existing MU artwork.
+ const src=side===0&&r.s===4&&r.id<=274?shelf4FrontStand(img,r):img;
+ const actualBodyWidth=Math.min(w*bodyScale,available*1.25);
+ const headWidth=w*headScale,baseWidth=Math.min(w*normal,available*1.17);
+ c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+ c.drawImage(src,0,0,w,cut,cx-headWidth/2,bottom-target,headWidth,headH);
+ // Blend across the shoulder and shoe lines; do not make a hard seam at the neck.
+ const yBody=bottom-baseH-bodyH, shoulder=Math.round(bodyH*.14), shoe=Math.round(bodyH*.91);
+ function band(from,to,a,b){
+   for(let j=from;j<to;j+=2){
+    let k=Math.min(j+2,to),t=((j+k)/2-from)/Math.max(1,to-from),ease=t*t*(3-2*t),W=a+(b-a)*ease;
+    c.drawImage(src,0,cut+(base-cut)*j/bodyH,w,(base-cut)*(k-j)/bodyH,cx-W/2,yBody+j,W,k-j);
+   }
+ }
+ band(0,shoulder,headWidth,actualBodyWidth);
+ c.drawImage(src,0,cut+(base-cut)*shoulder/bodyH,w,(base-cut)*(shoe-shoulder)/bodyH,cx-actualBodyWidth/2,yBody+shoulder,actualBodyWidth,shoe-shoulder);
+ band(shoe,Math.ceil(bodyH),actualBodyWidth,baseWidth);
+ c.drawImage(src,0,base,w,h-base,cx-baseWidth/2,bottom-baseH,baseWidth,baseH);
+ c.restore();
+}
+
+// Permanent approved scale: 438 px figure height at 401 px grid target, same baseline.
+// Preserve the large sculpted head and distinct hair silhouette; correct excessive width and short bodies.
+const collectorUniform=Object.freeze({height:1.092,headNormal:.464,headWide:.484,bodyWidthMin:.34,bodyWidthMax:.385,headWidthMax:.392,wideHairMax:.455,baseFraction:.12});
+function drawUniformCollector(c,img,r,side,cx,bottom,height){
+ const w=img.width,h=img.height,cut=Math.round(h*collectorNeck(img,r,side)),base=Math.round(h*.88);
+ const target=Math.min(height*collectorUniform.height,bottom-12),bigHair=/^(Луиз|Виллиан)( |$)/.test(r.n);
+ const headH=target*(bigHair?collectorUniform.headWide:collectorUniform.headNormal),baseH=target*collectorUniform.baseFraction,bodyH=target-headH-baseH;
+ const available=c.canvas.width===1000&&cx!==500?440:c.canvas.width*.90;
+ const src=side===0&&((r.s===4&&r.id<=274)||r.id===326||r.id===279)?shelf4FrontStand(img,r):img;
+ // Scale by original alpha spans rather than crop box width. Tall / wide hairstyles remain distinct.
+ const a=document.createElement('canvas');a.width=w;a.height=h;const ac=a.getContext('2d',{willReadFrequently:true});ac.drawImage(img,0,0);
+ const d=ac.getImageData(0,0,w,h).data;
+ function span(y1,y2){let mx=1;for(let y=Math.max(0,Math.floor(y1));y<Math.min(h,Math.ceil(y2));y++){let l=w,rr=-1;for(let x=0;x<w;x++)if(d[(y*w+x)*4+3]>160){l=Math.min(l,x);rr=Math.max(rr,x)}mx=Math.max(mx,rr-l+1)}return mx}
+ const hp=span(0,cut),bp=span(cut+(base-cut)*.12,cut+(base-cut)*.80),pp=span(base,h);
+ const nominal=target/h;
+ const hw=w*Math.min(nominal,target*(bigHair?collectorUniform.wideHairMax:collectorUniform.headWidthMax)/hp,available/w);
+ const bw=w*Math.max(target*collectorUniform.bodyWidthMin/bp,Math.min(nominal*1.03,target*collectorUniform.bodyWidthMax/bp));
+ const pw=w*Math.min(nominal, target*.415/pp,available*1.12/w);
+ c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+ c.drawImage(src,0,0,w,cut,cx-hw/2,bottom-target,hw,headH);
+ const yBody=bottom-baseH-bodyH,shoulder=Math.round(bodyH*.15),shoe=Math.round(bodyH*.90);
+ function band(from,to,a,b){for(let j=from;j<to;j+=2){let k=Math.min(j+2,to),t=((j+k)/2-from)/Math.max(1,to-from),W=a+(b-a)*t*t*(3-2*t);c.drawImage(src,0,cut+(base-cut)*j/bodyH,w,(base-cut)*(k-j)/bodyH,cx-W/2,yBody+j,W,k-j)}}
+ band(0,shoulder,hw,bw);
+ c.drawImage(src,0,cut+(base-cut)*shoulder/bodyH,w,(base-cut)*(shoe-shoulder)/bodyH,cx-bw/2,yBody+shoulder,bw,shoe-shoulder);
+ band(shoe,Math.ceil(bodyH),bw,pw);
+ c.drawImage(src,0,base,w,h-base,cx-pw/2,bottom-baseH,pw,baseH);c.restore();
+}
+async function figure(c,r,side,cx,bottom,height){
+// Verified batch: use complete cutouts, keeping original aspect ratio and original pedestal.
+if(r.id===599||r.id===600){const img=await loadPic(r.muViews[side]),h=Math.min(height*collectorUniform.height,bottom-12),w=img.width*h/img.height;c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.drawImage(img,cx-w/2,bottom-h,w,h);c.restore();return;}
+if(r.originalFigure){const img=await loadPic(r.muViews[side]);(r.club==='Челси'||r.s===4&&r.g==='Топ 11'||r.s>=5?drawUniformCollector:drawCollectorProportions)(c,img,r,side,cx,bottom,height);return;}
+
+
+const [file,a,b]=r.studio,[x,y,w,h]=side?b:a,img=await loadPic(r.muViews?r.muViews[side]:file),z=height/h
+c.save();c.translate(cx,bottom);c.scale(z,z)
+let sw=Math.min(w*.64,h*.225)
+c.save();c.scale(sw,15);let g=c.createRadialGradient(0,0,0,0,0,1)
+g.addColorStop(0,'#000b');g.addColorStop(1,'#0000');c.fillStyle=g;c.fillRect(-1,-1,2,2);c.restore()
+c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+const cut=Math.round(h*r.fit[side][0])
+c.restore()
+// Anchor the feet and keep head scale independent from shoulder, torso and leg sizing.
+// Match the Barcelona and City template. Hair width must never reduce figure height.
+const foot=Math.round(h*.917),top=Math.round(h*.49)
+const headH=r.id<=89 ? height*.49 : top*z
+const baseH=r.id<=89 ? Math.round(height*.083) : Math.round((h-foot)*(h-top)*z/(h-cut))
+const bodyH=r.id<=89 ? Math.round(height*.427*1.24) : Math.round((foot-cut)*(h-top)*z/(h-cut)*1.24)
+const chin=bottom-baseH-bodyH
+const width=w*z,extra=Math.max(0,Math.min(.15,(c.canvas.width===1000&&cx!==500?448:Infinity)/width-1))
+c.save()
+c.imageSmoothingEnabled=true
+c.imageSmoothingQuality='high'
+c.drawImage(img,x,y,w,cut,cx-width/2,chin-headH,width,headH)
+function band(from,to,growth){
+ const muWidth=r.club==='Манчестер Юнайтед'?(r.id<=164?.025:.065):0;
+ const scaled=width*(1+(extra+muWidth)*growth)
+ c.drawImage(img,x,y+cut+(foot-cut)*from/bodyH,w,(foot-cut)*(to-from)/bodyH,
+             cx-scaled/2,chin+from,scaled,to-from)
+}
+const shoulder=Math.round(bodyH*.12),boots=Math.round(bodyH*.92)
+function transition(from,to,reverse){
+ for(let j=from;j<to;j+=2){
+  const k=Math.min(to,j+2),t=((j+k)/2-from)/(to-from),ease=t*t*(3-2*t)
+  band(j,k,reverse?1-ease:ease)
+ }
+}
+transition(0,shoulder,false)
+band(shoulder,boots,1)
+transition(boots,bodyH,true)
+// FCB-99: position the shirt lettering in the gap between the hair and number 4.
+if(r.id===99 && side===1){
+ const scaleY=bodyH/(foot-cut), scaleX=width*(1+extra)/w
+ c.save()
+ c.translate(cx+3*scaleX,chin+(782-y-cut)*scaleY)
+ c.scale(scaleX,scaleY)
+ c.font='900 14px Arial, sans-serif'
+ c.textAlign='center'
+ c.textBaseline='alphabetic'
+ c.lineWidth=.85
+ c.strokeStyle='#461b16'
+ c.fillStyle='#ffda36'
+ c.strokeText('RAKITIC',0,5,60)
+ c.fillText('RAKITIC',0,5,60)
+ c.restore()
+}
+
+drawStand(c,img,r,x,y,w,h,foot,cx,bottom,width,baseH,side)
+c.restore()}
+const observer=new IntersectionObserver(entries=>{for(let e of entries)if(e.isIntersecting){let a=e.target;observer.unobserve(a);figure(a.getContext('2d'),byId.get(+a.dataset.id),0,200,534,+a.dataset.h).catch(()=>a.replaceWith('Фото недоступно'))}},{rootMargin:'250px'})
+function watch(){document.querySelectorAll('canvas[data-id]').forEach(x=>observer.observe(x))}
+function art(r,h=401){return r.photo?`<canvas width="400" height="550" data-id="${r.id}" data-h="${h}" aria-label="${esc(r.n)}"></canvas>`:`<span class="mon">${esc(r.n[0])}</span>`}
+async function render(r,side){
+let a=el('card'),c=a.getContext('2d'),accent=colors[rank(r)],g=c.createRadialGradient(500,530,0,500,530,740)
+g.addColorStop(0,'#224e83');g.addColorStop(.66,'#101f35');g.addColorStop(1,'#050a14');c.fillStyle=g;c.fillRect(0,0,1000,1476);c.save();c.strokeStyle='#0874be66';c.lineWidth=2;for(let i=12;i<155;i+=20){c.beginPath();c.moveTo(i,0);c.lineTo(0,i);c.moveTo(1000-i,1476);c.lineTo(1000,1476-i);c.stroke()}c.restore()
+if(r.originalFigure){const path="studio/collector-approved-background.jpeg";if(!cache.has(path)){const im=new Image();im.src=path;cache.set(path,im.decode().then(()=>im));}const bg=await cache.get(path);if(a!==el("card"))return;c.drawImage(bg,0,0,1000,1476);}
+function txt(t,x,y,size,color='#fff',weight='bold',max=900,align='left'){c.textAlign=align;c.font=weight+' '+size+'px Arial';c.fillStyle=color;c.fillText(t,x,y,max)}
+c.fillStyle='#c0fa49';c.beginPath();for(let p of [[60,46],[86,46],[75,85],[49,85]])c.lineTo(...p);c.fill()
+txt('Collector',96,86,52,'white','italic 900')
+let label='◇  '+levels[rank(r)].toUpperCase(),w=label.length*25+60;c.fillStyle=['#354357','#354357','#0054ca','#702fbd','#975b00','#b02535'][rank(r)];c.beginPath();c.roundRect(950-w,36,w,66,33);c.fill();txt(label,950-w/2,80,32,'white','bold',w-28,'center')
+if(side===2)await Promise.all([figure(c,r,0,260,1096,852),figure(c,r,1,740,1096,852)])
+else await figure(c,r,side,500,1096,858)
+c.save();c.translate(0,226);txt(r.n,55,1000,86,'white','italic 900',700);if(r.s!==10||r.num)txt('№'+r.num,945,1000,78,accent,'italic 900',170,'right')
+txt((r.sourceClub||team(r))+'  ·  '+r.pos,57,1060,39,'#c7d4e5','normal')
+if(r.note)txt(r.note,57,1100,29,'#ffce7b','bold',890)
+c.fillStyle='#42506a';c.fillRect(55,1114,890,2);txt(brand(r),55,1190,39);txt('Полка '+r.s+'   /   '+code(r),945,1190,35,'#c7d4e5','normal',600,'right')
+c.restore();
+}
+const norm=s=>String(s??"").toLowerCase().replaceAll("ё","е").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
+const originalNames=["Касильяс","Навас","Куртуа","Роналду","Роналдо","Карлос","Фигу","Бекхэм","Кака","Бензема","Рамос","Кроос","Марсело","Варан","Бэйл","Пепе","Иско","Асенсио","Мората","Хамес","Ковачич","Азар","Эдегор","Модрич","Ди Мария","Зидан","Рауль","Вальдес","Месси","Роналдиньо","Иньеста","Хави","Суарес","Пике","Это'о","Неймар","Ракитич","Фабрегас","Анри","Видаль","Гризманн","Туран","Пьянич","Коутиньо","Халилович","Гомеш","Агуэро","Сильва","Де Брёйне","Компани","Гюндоган","Жезус","Сане","Стерлинг","Лэмпард","Де Брюйне","Де Хеа","Гиггз","Руни","Ван Перси","Тевез","Коул","Шеррингем","Батт","Фил Нэвилл","Йорк","Стам","Ирвин","Ибрагимович","Швайнштайгер","Мата","Фалькао","Лукаку","Шоу","Рэшфорд","Погба","Блинд","Смоллинг","Феллайни","Чичарито","Эррера","Мхитарян","Санчес","Депай","Марсьяль","Джерард","Салах","Ван Дейк","Мане","Торрес","Фирмино","Балотелли","Шакири","Шкртел","Шмейхель","Чарльтон","Скоулз","Кин","Кантона","Гарри Нэвилл","Сульшер","Кан","Нойер","Левандовски","Рибери","Роббен","Лам","Мюллер","Гётце","Алонсо","Коста","Дрогба","Канте","Этоо","Ба","Луиз","Оскар","Игуаин","Педро","Виллиан","Чех","Буффон","Баджо","Недвед","Мальдини","Пирло","Неста","Дель Пьеро","Трезеге","Индзаги","Каморанези","Дибала","Манджукич","Маркизио","Пато","Эль Шарави","Черчи","Де Йонг","Бэкхэм","Занети","Ройс","Мбаппе","Кавани","Обамеянг","Озил","Уилшир","Уолкотт","Икарди","Кондогбиа","Янузай","Вилья","Кейн","Льоренте","Снейдер","Тотти","Батистута","Гомес","Аршавин","Халк","Гамшик","Клозе","Варди","Ноер","Гетце","Подольски","Заннети","Виль","Гвардиола","Анчелотти","Клопп","Фергюсон","Энрике","Венгер","Моуриньо","Симеоне","Манчини","Ван Гал","Лев","Конте","Вильмотс","Мойес","С. Индзаги","Репднапп","Реднапп","Ф. Индзаги","Винисиус","Ямаль","Коллина"]
+const en="casillas navas courtois ronaldo nazario carlos figo beckham kaka benzema ramos kroos marcelo varane bale pepe isco asensio morata james kovacic hazard odegaard modric di_maria zidane raul valdes messi ronaldinho iniesta xavi suarez pique etoo neymar rakitic fabregas henry vidal griezmann turan pjanic coutinho halilovic gomes aguero silva de_bruyne kompany gundogan jesus sane sterling lampard de_bruyne schmeichel charlton giggs rooney scholes keane cantona gary_neville solskjaer de_gea van_persie tevez cole sheringham butt phil_neville yorke stam irwin ibrahimovic schweinsteiger mata falcao lukaku shaw rashford pogba blind smalling fellaini chicharito herrera mkhitaryan sanchez depay martial gerrard salah van_dijk mane torres firmino balotelli shaqiri skrtel neuer cech ribery lewandowski drogba robben lahm kante muller kahn gotze alonso costa etoo ba luiz oscar higuain pedro willian buffon baggio nedved maldini pirlo nesta del_piero trezeguet inzaghi camoranesi dybala mandzukic marchisio pato el_shaarawy cerci de_jong beckham zanetti reus mbappe cavani aubameyang ozil wilshere walcott icardi kondogbia januzaj villa kane llorente sneijder totti batistuta gomez arshavin hulk hamsik klose vardy neuer gotze podolski zanetti villa guardiola ancelotti klopp ferguson enrique wenger mourinho simeone mancini van_gaal low conte wilmots moyes simone_inzaghi redknapp redknapp inzaghi vinicius yamal collina".split(' ')
+const dictionary=new Map(originalNames.map((x,i)=>[norm(x),en[i]?.replaceAll('_',' ')]))
+const clubEN='real_madrid barcelona manchester_city manchester_united liverpool bayern chelsea juventus milan psg arsenal inter dortmund atletico tottenham galatasaray everton roma fiorentina corinthians zenit monaco napoli lazio bayer wolfsburg west_ham leicester palmeiras los_angeles new_york_city'.split(' ')
+const clubs=[...new Set(rows.filter(x=>x.s<8&&!x.g.startsWith('Топ')).map(team))]
+function person(r){
+ const x=norm((JSON.parse(r.key)[2]).replace(/ *\d+$/,''))
+ const n=dictionary.get(x)||dictionary.get(x.split(' ').pop())||x
+ if(n==='silva')return ['Манчестер Сити','Испания'].includes(team(r))?'david silva':'thiago silva'
+ if(n==='costa')return ['Бавария','Ювентус'].includes(team(r))?'douglas costa':'diego costa'
+ return n
+}
+const aliasNames={ronaldo:'cristiano ronaldo роналду',nazario:'ronaldo nazario роналдо',messi:'lionel messi',gerrard:'steven gerrard джеррард','de bruyne':'kevin de bruyne де брюйне де брейне',beckham:'david beckham бекхэм бэкхэм',neuer:'нойер ноер',mane:'sadio mane',salah:'mohamed salah','van dijk':'virgil van dijk'}
+function aliases(r){let p=person(r);return [p,aliasNames[p],extraEN[p],clubEN[clubs.indexOf(team(r))]?.replaceAll('_',' '),JSON.parse(r.key)[2]].join(' ')}
+const unique=a=>[...new Set(a)]
+function catalogTeam(r){if(r.sourceClub)return r.sourceClub;const t=team(r);if((r.id<=89&&t==='Топ 11')||t==='Топ 11 · Реал чёрный')return 'Реал Мадрид';return t}
+const extraEN={aguero:'sergio kun',suarez:'luis',sterling:'raheem',kompany:'vincent',rooney:'wayne',beckham:'david',xavi:'hernandez',iniesta:'andres',henry:'thierry',torres:'fernando',firmino:'roberto',coutinho:'philippe',balotelli:'mario',skrtel:'martin',ronaldinho:'gaucho',fabregas:'cesc',lampard:'frank',gomes:'andre',griezmann:'antoine',bale:'gareth',modric:'luka',casillas:'iker',ramos:'sergio',benzema:'karim',zidane:'zinedine',kroos:'toni',giggs:'ryan',pique:'gerard',rakitic:'ivan',valdes:'victor'}
+
+const viewState={limit:36,query:'',s:0,club:'',rank:-1,brand:-1,kit:0};
+const select=(id,items,selected)=>{const node=el(id);node.replaceChildren(...items.map(([k,v])=>new Option(v,k)));node.value=String(selected);};
+function setupFilters(){
+ select('shelf',[[0,'Все полки'],...shelves.flatMap((name,i)=>i&&rows.some(r=>r.s===i)?[[i,'Полка '+i+' · '+name]]:[])],viewState.s);
+ select('rarity',[[-1,'Все категории'],...levels.map((n,i)=>[i,n])],viewState.rank);
+ select('brand',[[-1,'Все бренды'],...brands.map((n,i)=>[i,n])],viewState.brand);
+ const source=rows.filter(r=>!viewState.s||r.s===viewState.s);
+ const available=unique(source.map(catalogTeam)).sort((a,b)=>a.localeCompare(b,'ru'));
+ if(!available.includes(viewState.club))viewState.club='';
+ select('team',[['','Все команды'],...available.map(n=>[n,n])],viewState.club);
+ const group=source.filter(r=>!viewState.club||catalogTeam(r)===viewState.club);
+ const availableKits=unique(group.map(r=>r.kit)).filter(k=>k&&kits[k]).sort((a,b)=>kits[a].localeCompare(kits[b],'ru'));
+ if(!availableKits.includes(viewState.kit))viewState.kit=0;
+ select('kit',[[0,'Все формы'],...availableKits.map(k=>[k,kits[k]])],viewState.kit);
+}
+const searchable=new Map(rows.map(r=>[r.id,norm([r.n,aliases(r),catalogTeam(r),r.g,r.club,brand(r),code(r),kits[r.kit],r.pos,r.note].join(' '))]));
+function matches(r){
+ const f=viewState;
+ if(f.s&&r.s!==f.s||f.club&&catalogTeam(r)!==f.club||f.rank>=0&&rank(r)!==f.rank||f.brand>=0&&r.brand!==f.brand||f.kit&&r.kit!==f.kit)return false;
+ return norm(f.query).replace(/№\s*/g,'').split(/\s+/).every(w=>/^\d+$/.test(w)?r.num===Number(w):searchable.get(r.id).includes(w));
+}
+function tile(r){
+ let col=colors[rank(r)];
+ return '<button class="tile" type="button" data-open="'+r.id+'" style="--accent:'+col+';--glow:'+col+'40">'+art(r)+'<span class="badge">'+esc(levels[rank(r)])+'</span>'+(r.num?'<span class="num">№'+r.num+'</span>':'')+'<div><b>'+esc(r.n)+'</b><small>'+esc(catalogTeam(r))+'</small><small>'+esc(code(r))+' · '+esc(brand(r))+'</small></div></button>';
+}
+function draw(){
+ observer.disconnect();
+ const filtered=rows.filter(matches);
+ el('result-count').textContent='Фигурки · '+filtered.length;
+ el('results').innerHTML=filtered.length?filtered.slice(0,viewState.limit).map(tile).join(''):'<p class="empty">Нет совпадений. Попробуйте изменить поиск или фильтры.</p>';
+ el('more').hidden=filtered.length<=viewState.limit;
+ el('more').textContent='Показать ещё · '+Math.max(0,filtered.length-viewState.limit);
+ watch();
+}
+let selected=null;
+function show(id,side=2){
+ const r=selected=byId.get(id);if(!r)return;
+ dlg.innerHTML='<div class="line cardbar"><strong>'+esc(r.n)+'</strong><button type="button" data-close aria-label="Закрыть">✕</button></div><canvas id="card" width="1000" height="1476" aria-label="'+esc(r.n)+'"></canvas><div class="row views">'+['Спереди','Сзади','Оба вида'].map((x,i)=>'<button type="button" class="mini '+(side===i?'on':'')+'" data-side="'+i+'" aria-pressed="'+(side===i)+'">'+x+'</button>').join('')+'</div><dl><dt>Команда</dt><dd>'+esc(catalogTeam(r))+'</dd><dt>Форма</dt><dd>'+esc(r.s===10?r.g:kits[r.kit]||'Не указана')+'</dd><dt>Редкость</dt><dd>'+esc(levels[rank(r)])+'</dd><dt>Производитель</dt><dd>'+esc(brand(r))+'</dd><dt>Полка</dt><dd>'+r.s+'</dd></dl><p id="card-status" role="status"></p>'+(r.note?'<p>'+esc(r.note)+'</p>':'');
+ if(!dlg.open)dlg.showModal();
+ render(r,side).catch(()=>{const status=el('card-status');if(status)status.textContent='Не удалось загрузить фотографию.';});
+}
+el('query').addEventListener('input',e=>{viewState.query=e.target.value;viewState.limit=36;draw()});
+for(const [id,key] of [['shelf','s'],['team','club'],['rarity','rank'],['brand','brand'],['kit','kit']])el(id).addEventListener('change',e=>{
+ viewState[key]=key==='club'?e.target.value:Number(e.target.value);
+ if(key==='s'){viewState.club='';viewState.kit=0}
+ if(key==='club')viewState.kit=0;
+ viewState.limit=36;setupFilters();draw();
+});
+el('reset').addEventListener('click',()=>{Object.assign(viewState,{limit:36,query:'',s:0,club:'',rank:-1,brand:-1,kit:0});el('query').value='';setupFilters();draw()});
+el('more').addEventListener('click',()=>{viewState.limit+=36;draw()});
+el('results').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)show(+b.dataset.open)});
+dlg.addEventListener('click',e=>{const b=e.target.closest('button');if(b?.hasAttribute('data-close'))dlg.close();else if(b?.hasAttribute('data-side')&&selected)show(selected.id,+b.dataset.side);else if(e.target===dlg){const x=dlg.getBoundingClientRect();if(e.clientX<x.left||e.clientX>x.right||e.clientY<x.top||e.clientY>x.bottom)dlg.close()}});
+el('total').textContent=rows.length;
+el('rare').textContent=rows.filter(r=>rank(r)===2).length;
+el('superrare').textContent=rows.filter(r=>rank(r)===3).length;
+setupFilters();draw();
+// Retire the obsolete public interactive offline worker; do not touch the owner's stored edits.
+if('serviceWorker' in navigator)navigator.serviceWorker.getRegistrations().then(regs=>Promise.all(regs.filter(r=>r.scope===new URL('./',location.href).href).map(r=>r.unregister()))).catch(()=>{});
+</script></body></html>
