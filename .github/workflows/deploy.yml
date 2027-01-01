@@ -29,6 +29,8 @@ jobs:
           cp public-view.html site/index.html
           cp full/db.js site/
           cp -R full/studio site/studio
+          mkdir -p site/personal
+          cp -a full/. site/personal/
           touch site/.nojekyll
           echo "self.addEventListener('install',()=>self.skipWaiting());" > site/collector-sw.js
 
